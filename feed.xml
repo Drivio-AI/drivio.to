@@ -79,20 +79,10 @@
     <title>How to Track Mileage on iPhone Automatically</title>
     <link href="https://drivio.to/blog/automatic-trip-tracking-iphone/"/>
     <id>https://drivio.to/blog/automatic-trip-tracking-iphone/</id>
-    <updated>2026-11-03T00:00:00Z</updated>
+    <updated>2026-11-25T00:00:00Z</updated>
     <published>2026-04-17T00:00:00Z</published>
     <category term="How it works"/>
     <summary>Set up automatic mileage tracking on iPhone, check location permissions, review recorded drives, and troubleshoot missing trips with Drivio.</summary>
-  </entry>
-
-  <entry>
-    <title>iPhone Trip Tracking and Battery Life: What to Expect</title>
-    <link href="https://drivio.to/blog/iphone-trip-tracking-battery-life/"/>
-    <id>https://drivio.to/blog/iphone-trip-tracking-battery-life/</id>
-    <updated>2026-11-03T00:00:00Z</updated>
-    <published>2026-04-17T00:00:00Z</published>
-    <category term="How it works"/>
-    <summary>Learn what affects an iPhone trip tracker’s battery use, how background location works, and how to check battery consumption on your own drives.</summary>
   </entry>
 
   <entry>
@@ -119,20 +109,10 @@
     <title>Daily Commute Log on iPhone: Setup &amp; Weekly Review</title>
     <link href="https://drivio.to/blog/daily-commute-log-iphone/"/>
     <id>https://drivio.to/blog/daily-commute-log-iphone/</id>
-    <updated>2026-11-03T00:00:00Z</updated>
+    <updated>2026-11-25T00:00:00Z</updated>
     <published>2026-04-17T00:00:00Z</published>
     <category term="Commute"/>
     <summary>Build a daily commute log with Drivio and compare duration, distance, and detours. Includes a simple weekly review example and missing-trip checks.</summary>
-  </entry>
-
-  <entry>
-    <title>How to See Where You Actually Drove Last Month on iPhone</title>
-    <link href="https://drivio.to/blog/see-where-you-drove-last-month/"/>
-    <id>https://drivio.to/blog/see-where-you-drove-last-month/</id>
-    <updated>2026-04-17T00:00:00Z</updated>
-    <published>2026-04-17T00:00:00Z</published>
-    <category term="Commute"/>
-    <summary>Most people have a vague sense of where they went last month. A good trip tracker lets you see it in sharp detail — and the view is often surprising.</summary>
   </entry>
 
   <entry>
@@ -149,7 +129,7 @@
     <title>How to Make a Road Trip Journal Your Friends Will Actually Read</title>
     <link href="https://drivio.to/blog/road-trip-journal-friends-will-read/"/>
     <id>https://drivio.to/blog/road-trip-journal-friends-will-read/</id>
-    <updated>2026-04-17T00:00:00Z</updated>
+    <updated>2026-11-25T00:00:00Z</updated>
     <published>2026-04-17T00:00:00Z</published>
     <category term="Road trip"/>
     <summary>Most road trip journals nobody reads — not even the person who made them. The ones that get shared and remembered follow a few specific principles.</summary>
@@ -166,40 +146,20 @@
   </entry>
 
   <entry>
-    <title>From GPS Trace to Shareable Road Trip Poster in 60 Seconds</title>
-    <link href="https://drivio.to/blog/gps-to-road-trip-poster/"/>
-    <id>https://drivio.to/blog/gps-to-road-trip-poster/</id>
-    <updated>2026-04-17T00:00:00Z</updated>
-    <published>2026-04-17T00:00:00Z</published>
-    <category term="Road trip"/>
-    <summary>A raw GPS trace is a wiggly line on a map. Here's how to turn one into a vertical road trip poster your friends actually want to share.</summary>
-  </entry>
-
-  <entry>
     <title>Match iPhone Photos to a Road Trip: Setup &amp; Missing Photos</title>
     <link href="https://drivio.to/blog/match-iphone-photos-to-road-trip/"/>
     <id>https://drivio.to/blog/match-iphone-photos-to-road-trip/</id>
-    <updated>2026-11-03T00:00:00Z</updated>
+    <updated>2026-11-25T00:00:00Z</updated>
     <published>2026-04-17T00:00:00Z</published>
     <category term="Road trip"/>
     <summary>Add iPhone photos to a Drivio Journey, review time-based suggestions, and fix missing photos caused by permissions, timestamps, or limited library access.</summary>
   </entry>
 
   <entry>
-    <title>How to Share Your Live Location With Family Only While Driving</title>
-    <link href="https://drivio.to/blog/share-live-location-family-while-driving/"/>
-    <id>https://drivio.to/blog/share-live-location-family-while-driving/</id>
-    <updated>2026-11-03T00:00:00Z</updated>
-    <published>2026-04-17T00:00:00Z</published>
-    <category term="Live Share"/>
-    <summary>Learn how Drivio Live Share uses public links and private invitations, when sessions end, and how to stop updates or delete a share.</summary>
-  </entry>
-
-  <entry>
     <title>How to Share Your ETA on iPhone While Driving</title>
     <link href="https://drivio.to/blog/share-eta-while-driving/"/>
     <id>https://drivio.to/blog/share-eta-while-driving/</id>
-    <updated>2026-11-03T00:00:00Z</updated>
+    <updated>2026-11-25T00:00:00Z</updated>
     <published>2026-04-17T00:00:00Z</published>
     <category term="Live Share"/>
     <summary>Share an arrival estimate with Apple Maps, or use Drivio Live Share for a live drive view. Learn the difference and check when sharing ends.</summary>

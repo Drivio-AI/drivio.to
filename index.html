@@ -25,7 +25,7 @@
 <meta property="og:image" content="https://drivio.to/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Drivio — Automatic Road Trip Journal for iPhone">
-<meta name="twitter:description" content="An iOS trip tracker that records every drive automatically — your commute, errands, and road trips. Curate them into Journeys with photos and posters.">
+<meta name="twitter:description" content="Automatically record your drives on iPhone. Turn road trips into Journeys with photos, memory pins, and shareable posters. Free to start, no account needed.">
 <meta name="twitter:image" content="https://drivio.to/og-image.png">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
@@ -50,6 +50,12 @@
   "url": "https://drivio.to/",
   "installUrl": "https://apps.apple.com/app/id6762179455",
   "image": "https://drivio.to/icon-512.png",
+  "screenshot": [
+    "https://drivio.to/images/screenshot-just-drive.jpg",
+    "https://drivio.to/images/screenshot-replay-the-road.jpg",
+    "https://drivio.to/images/screenshot-every-journey.jpg",
+    "https://drivio.to/images/screenshot-your-trips.jpg"
+  ],
   "offers": [
     {
       "@type": "Offer",
@@ -90,6 +96,62 @@
     "contactType": "customer support",
     "email": "support@drivio.to"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Drivio free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can record unlimited drives and build unlimited Journeys for free. Drivio Pro ($2.99 a month or $19.99 a year) adds premium poster templates, iCloud backup, and Live Share."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Drivio has no sign-up. Your trip history is stored on your iPhone by default; optional backup uses your own iCloud Drive."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Drivio need Always location access?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Drives start and end while the app is in the background, so Drivio needs “Always Allow” location and Motion & Fitness access to detect them. With “While Using the App,” background trip detection will not work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will Drivio drain my battery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Battery use varies with drive duration, GPS reception, device condition, and Live Share use. Location recording uses power while you drive. Drivio does not promise a fixed daily battery percentage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Drivio work without an internet connection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Trip detection and recording work fully offline. Internet is only required for iCloud backup and Live Share."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is Drivio different from a mileage tracker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Drivio is a journal for remembering drives rather than a tool for filing expenses. It records every drive automatically, lets you replay the route, and turns the ones that matter into Journeys."
+      }
+    }
+  ]
 }
 </script>
 <style>
@@ -342,6 +404,15 @@ section { padding: 100px 0; }
 }
 main .feature-card a { color: var(--cream); text-underline-offset: 3px; }
 
+/* ─── Screenshots ─── */
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.shots figure { min-width: 0; }
+.shots img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); }
+.shots figcaption { margin-top: 12px; font-size: 13px; color: var(--text-secondary); text-align: center; }
+
+/* ─── FAQ ─── */
+.faq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+
 /* ─── How it works ─── */
 .steps {
   display: grid; grid-template-columns: repeat(3, 1fr);
@@ -484,6 +555,8 @@ footer p {
     grid-template-columns: 1fr;
     max-width: 400px;
   }
+  .shots { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .faq-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
   .hero { grid-template-columns: 1fr; gap: 36px; text-align: center; padding: 110px 24px 48px; }
   .hero-sub { margin-left: auto; margin-right: auto; }
   .hero-preview { max-width: 270px; }
@@ -531,9 +604,9 @@ footer p {
 <!-- Hero -->
 <section class="hero container">
   <div class="hero-content">
-    <div class="hero-badge">A road trip journal for iPhone</div>
+    <div class="hero-badge">Automatic trip tracker for iPhone</div>
     <h1>The road trip journal<br><span class="gradient">that writes itself.</span></h1>
-    <p class="hero-sub">Automatically record your drives, then turn the memorable ones into Journeys. Add photos and memory pins, revisit your route, and share your story as a poster.</p>
+    <p class="hero-sub">Drivio is an automatic trip tracker for iPhone. It records every drive in the background, lets you replay the route, and turns the memorable ones into Journeys with photos, memory pins, and a shareable poster.</p>
     <div class="hero-actions">
       <a href="https://apps.apple.com/app/apple-store/id6762179455?pt=128778562&amp;ct=website_home&amp;mt=8" class="btn btn-primary" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -566,8 +639,8 @@ footer p {
       </div>
       <div class="feature-card fade-up">
         <div class="feature-icon gold">&#128202;</div>
-        <h3>Daily Trip Insights</h3>
-        <p>Your daily commute, weekend errands, and road trips — all auto-logged. A complete trip history so you can see where you go, when you go, and how often.</p>
+        <h3>Trip History &amp; Replay</h3>
+        <p>Your commute, errands, and road trips are all logged automatically. Open any drive to see its route on the map, then replay it mile by mile with a scrubber, GPS timestamps, and adjustable playback speed.</p>
       </div>
       <div class="feature-card fade-up">
         <div class="feature-icon cream">&#128205;</div>
@@ -589,6 +662,35 @@ footer p {
         <h3>Private by Design</h3>
         <p>Your trip history is stored on your iPhone by default. Optional backup uses your iCloud Drive; Live Share uses Apple's CloudKit. No Drivio account required. <a href="privacy.html">Read how your data is handled.</a></p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Screenshots -->
+<section id="screenshots">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-label">In the app</div>
+      <h2 class="section-title">See your drives, then replay them</h2>
+      <p class="section-desc">From the live map to a finished Journey, here is what Drivio looks like on iPhone.</p>
+    </div>
+    <div class="shots">
+      <figure>
+        <img src="images/screenshot-just-drive.jpg" alt="Drivio live map in standby, waiting to start recording automatically when you drive" width="598" height="1300" loading="lazy" decoding="async">
+        <figcaption>Starts recording on its own</figcaption>
+      </figure>
+      <figure>
+        <img src="images/screenshot-replay-the-road.jpg" alt="Drivio replaying a drive from San Francisco to Sonoma with a playback scrubber and timestamps" width="598" height="1300" loading="lazy" decoding="async">
+        <figcaption>Replay any drive, mile by mile</figcaption>
+      </figure>
+      <figure>
+        <img src="images/screenshot-every-journey.jpg" alt="Drivio Journey screen for a Sonoma weekend with route map, trip stats, photos, and memory stops" width="598" height="1300" loading="lazy" decoding="async">
+        <figcaption>Group drives into a Journey</figcaption>
+      </figure>
+      <figure>
+        <img src="images/screenshot-your-trips.jpg" alt="Drivio settings showing location, motion, trip recording, and App Lock controls" width="598" height="1300" loading="lazy" decoding="async">
+        <figcaption>Your trips stay on your iPhone</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -671,6 +773,24 @@ footer p {
       <div class="feature-card"><h3><a href="blog/automatic-trip-tracking-iphone/">Set up automatic tracking</a></h3><p>Check permissions and review a test drive, then build a <a href="blog/daily-commute-log-iphone/">daily commute log</a>.</p></div>
       <div class="feature-card"><h3><a href="blog/match-iphone-photos-to-road-trip/">Add your road trip photos</a></h3><p>Find missing images and attach notes to <a href="blog/memory-pins-road-trip-stops/">Memory Stops</a>.</p></div>
       <div class="feature-card"><h3><a href="blog/share-eta-while-driving/">Share an ETA or a live drive</a></h3><p>Choose the right sharing feature and review the <a href="blog/choose-private-mileage-tracker/">privacy checklist</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">FAQ</div>
+      <h2 class="section-title">Questions before you drive</h2>
+    </div>
+    <div class="faq-grid">
+      <div class="feature-card"><h3>Is Drivio free?</h3><p>Yes. You can record unlimited drives and build unlimited Journeys for free. Drivio Pro ($2.99 a month or $19.99 a year) adds premium poster templates, iCloud backup, and Live Share.</p></div>
+      <div class="feature-card"><h3>Do I need an account?</h3><p>No. Drivio has no sign-up. Your trip history is stored on your iPhone by default; optional backup uses your own iCloud Drive. <a href="privacy.html">How your data is handled</a>.</p></div>
+      <div class="feature-card"><h3>Why does Drivio need Always location access?</h3><p>Drives start and end while the app is in the background, so Drivio needs “Always Allow” location and Motion &amp; Fitness access to detect them. With “While Using the App,” background trip detection will not work. <a href="support.html">Setup help</a>.</p></div>
+      <div class="feature-card"><h3>Will Drivio drain my battery?</h3><p>Battery use varies with drive duration, GPS reception, device condition, and Live Share use. Location recording uses power while you drive. Drivio does not promise a fixed daily battery percentage. <a href="blog/automatic-trip-tracking-iphone/#battery">More on battery life</a>.</p></div>
+      <div class="feature-card"><h3>Does Drivio work without an internet connection?</h3><p>Yes. Trip detection and recording work fully offline. Internet is only required for iCloud backup and Live Share.</p></div>
+      <div class="feature-card"><h3>How is Drivio different from a mileage tracker?</h3><p>Drivio is a journal for remembering drives rather than a tool for filing expenses. It records every drive automatically, lets you replay the route, and turns the ones that matter into Journeys. <a href="blog/drivio-vs-mileiq-vs-stride/">Compare Drivio with MileIQ and Stride</a>.</p></div>
     </div>
   </div>
 </section>
