@@ -7,13 +7,23 @@
   <id>https://drivio.to/</id>
   <icon>https://drivio.to/favicon-32.png</icon>
   <logo>https://drivio.to/icon-512.png</logo>
-  <updated>2026-11-03T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author>
     <name>Drivio</name>
     <uri>https://drivio.to/</uri>
     <email>support@drivio.to</email>
   </author>
   <rights>© 2026 Drivio. All rights reserved.</rights>
+
+  <entry>
+    <title>Drivio vs Polarsteps: Road Trip Journal or Travel Tracker?</title>
+    <link href="https://drivio.to/blog/drivio-vs-polarsteps/"/>
+    <id>https://drivio.to/blog/drivio-vs-polarsteps/</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <published>2026-12-09T00:00:00Z</published>
+    <category term="Comparison"/>
+    <summary>Compare Drivio and Polarsteps for recording trips on iPhone. See how each starts tracking, what is free, where trips are kept and which fits a road trip.</summary>
+  </entry>
 
   <entry>
     <title>How Drivio Stores Your Trips: Local History and Optional iCloud</title>

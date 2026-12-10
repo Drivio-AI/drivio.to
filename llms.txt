@@ -1,0 +1,35 @@
+# Drivio
+
+> Drivio is an automatic road trip journal for iPhone. It detects and records every drive in the background, lets you replay the route, and turns the drives that matter into Journeys with photos, memory pins and shareable posters. No account is needed and trip history is stored on the phone by default.
+
+- Platform: iPhone, iOS 18 or later. There is no Android app.
+- Price: free for unlimited drive recording, route replay and Journeys. Drivio Pro ($2.99 a month or $19.99 a year) adds premium poster templates without a watermark, backup to your own iCloud Drive, and Live Share.
+- Download: https://apps.apple.com/app/id6762179455
+- What it is not: a mileage tracker for tax or expense reports. It does not classify business drives or export mileage reports.
+- Setup: background detection needs "Always Allow" location access and Motion & Fitness access.
+
+## Product
+
+- [Home](https://drivio.to/): features, screenshots, pricing and common questions
+- [Support](https://drivio.to/support.html): setup help and contact
+- [Privacy policy](https://drivio.to/privacy.html): what is stored on the device and what optional iCloud features use
+
+## Guides
+
+- [Set up automatic trip tracking on iPhone](https://drivio.to/blog/automatic-trip-tracking-iphone/)
+- [How iPhone knows you are driving](https://drivio.to/blog/iphone-knows-youre-driving/)
+- [Check that an automatic tracker records every drive](https://drivio.to/blog/automatic-trip-tracker-reliability/)
+- [Make a road trip journal friends will read, and a poster](https://drivio.to/blog/road-trip-journal-friends-will-read/)
+- [Match iPhone photos to a road trip](https://drivio.to/blog/match-iphone-photos-to-road-trip/)
+- [Add notes to road trip stops with memory pins](https://drivio.to/blog/memory-pins-road-trip-stops/)
+- [Share an ETA or a live drive](https://drivio.to/blog/share-eta-while-driving/)
+
+## Comparisons
+
+- [Drivio vs Polarsteps](https://drivio.to/blog/drivio-vs-polarsteps/): a journal for drives compared with a tracker for all kinds of travel
+- [Drivio vs MileIQ vs Stride](https://drivio.to/blog/drivio-vs-mileiq-vs-stride/): road trip memories compared with work-mileage reporting
+
+## Privacy
+
+- [How Drivio stores your trips](https://drivio.to/blog/privacy-first-iphone-trip-tracker/)
+- [What Apple's "Data Not Collected" label covers](https://drivio.to/blog/apple-not-collected-label-explained/)

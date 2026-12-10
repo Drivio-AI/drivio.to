@@ -25,6 +25,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://drivio.to/blog/drivio-vs-polarsteps/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://drivio.to/blog/drivio-vs-mileiq-vs-stride/</loc>
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
