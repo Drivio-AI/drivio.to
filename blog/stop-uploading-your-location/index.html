@@ -80,6 +80,9 @@ footer p{font-size:13px;color:var(--text-muted)}
 .footer-links a{font-size:13px;color:var(--text-muted);text-decoration:none;transition:color 0.2s}
 .footer-links a:hover{color:var(--text-secondary)}
 @media (max-width:640px){h1{font-size:30px}.lede{font-size:17px}article{padding:100px 20px 40px}article h2{font-size:22px}.cta-box{padding:24px}}
+.store-badge { margin: 32px 0; }
+.store-badge a { display: inline-block; border: none !important; text-decoration: none !important; }
+.store-badge img { display: block; width: 150px; height: 50px; margin: 0; border: 0; border-radius: 0; }
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://drivio.to/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://drivio.to/blog/"},{"@type":"ListItem","position":3,"name":"Stop Uploading Your Location: A Local-First Approach to Trip Tracking","item":"https://drivio.to/blog/stop-uploading-your-location/"}]}
@@ -104,6 +107,7 @@ footer p{font-size:13px;color:var(--text-muted)}
 <p>This is called a <em>cloud-first</em> architecture, and it's the default for pretty much everything because it's familiar. Web developers have been building this pattern for twenty years. It's what every backend framework is optimized for. It's also what every tutorial teaches.</p>
 <p>For a trip tracker, though, it's the wrong shape.</p>
 
+<p class="store-badge"><a href="https://gitdex.ai/go/h4i3cvg8"><img src="../../images/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a></p>
 <h2>What "Local-First" Actually Means</h2>
 <p>Local-first flips the arrows. The source of truth is on the device, not on a server:</p>
 <ol>

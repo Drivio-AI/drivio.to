@@ -99,6 +99,9 @@ article td { color: var(--text-secondary); }
 .footer-links { flex-wrap: wrap; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.store-badge { margin: 32px 0; }
+.store-badge a { display: inline-block; border: none !important; text-decoration: none !important; }
+.store-badge img { display: block; width: 150px; height: 50px; margin: 0; border: 0; border-radius: 0; }
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://drivio.to/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://drivio.to/blog/"},{"@type":"ListItem","position":3,"name":"Save Road Trip Stops with Notes: Drivio Memory Pins","item":"https://drivio.to/blog/memory-pins-road-trip-stops/"}]}
@@ -115,6 +118,7 @@ article td { color: var(--text-secondary); }
 <h2 id="create">Add a memory to a recorded stop</h2>
 <ol><li>Open a Journey containing the relevant drives.</li><li>Find the stop in the Memory Stops list. Check the place and time against your recollection.</li><li>Open the stop’s memory editor, write a short note in “What happened here?”, and save.</li><li>Reopen the Journey to check the note. Add suitable Journey photos separately if you want more context.</li></ol>
 <p>Use this workflow while parked or after the trip. Drivio’s current memory workflow is based on recorded stops; it is not a promise that you can drop an arbitrary pin anywhere on a map.</p>
+<p class="store-badge"><a href="https://gitdex.ai/go/h4i3cvg8"><img src="../../images/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a></p>
 <h2 id="template">A note template you can reuse</h2>
 <blockquote>Place: [name or landmark]<br>Remember: [the specific moment]<br>Return tip: [what would help next time]</blockquote>
 <p>For example: “Riverside café — shared a cinnamon roll after the walk. Entrance is beside the bridge.” This is an illustrative note, not a review of a particular business.</p>

@@ -90,6 +90,9 @@ article h2 { scroll-margin-top: 88px; }
 .footer-links { flex-wrap: wrap; }
 a:focus-visible, .table-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.store-badge { margin: 32px 0; }
+.store-badge a { display: inline-block; border: none !important; text-decoration: none !important; }
+.store-badge img { display: block; width: 150px; height: 50px; margin: 0; border: 0; border-radius: 0; }
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://drivio.to/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://drivio.to/blog/"}, {"@type": "ListItem", "position": 3, "name": "Check Your iPhone Trip Tracker: Missing & Partial Drives", "item": "https://drivio.to/blog/automatic-trip-tracker-reliability/"}]}
@@ -105,6 +108,7 @@ a:focus-visible, .table-scroll:focus-visible { outline: 2px solid var(--accent);
 <p>Written by Drivio. This is a review method you can use with your own drives, not a published benchmark or a promise of a particular capture rate.</p>
 <h2 id="setup">Check setup before measuring</h2>
 <p>For Drivio, complete the <a href="../automatic-trip-tracking-iphone/">automatic tracking setup</a> and review one familiar drive. Note the iPhone model, iOS version, app version, location and motion permissions, and whether Low Power Mode was enabled. Keep these conditions in your log so you can compare like with like.</p>
+<p class="store-badge"><a href="https://gitdex.ai/go/h4i3cvg8"><img src="../../images/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a></p>
 <h2 id="worksheet">Keep a separate two-week checklist</h2>
 <p>After parking, write down each drive independently of the app. Do not build your reference list from the tracker’s history: that would leave out the very drives you are trying to detect as missing.</p>
 <ul><li><strong>Expected drive:</strong> date, approximate departure and arrival, and a short route label.</li><li><strong>Recorded:</strong> yes, no or partial. Check that both the beginning and end are present.</li><li><strong>Route:</strong> note gaps, split recordings or an unexpected route shape.</li><li><strong>Context:</strong> short errand, usual commute, passenger ride, permission change or phone restart.</li><li><strong>Next check:</strong> what you changed and what happened on the next comparable drive.</li></ul>

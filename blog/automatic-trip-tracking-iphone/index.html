@@ -205,6 +205,9 @@ article td { color: var(--text-secondary); }
 .footer-links { flex-wrap: wrap; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.store-badge { margin: 32px 0; }
+.store-badge a { display: inline-block; border: none !important; text-decoration: none !important; }
+.store-badge img { display: block; width: 150px; height: 50px; margin: 0; border: 0; border-radius: 0; }
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://drivio.to/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://drivio.to/blog/"},{"@type":"ListItem","position":3,"name":"How to Track Mileage on iPhone Automatically","item":"https://drivio.to/blog/automatic-trip-tracking-iphone/"}]}
@@ -241,6 +244,7 @@ article td { color: var(--text-secondary); }
 <li><strong>Take a short, familiar drive.</strong> After parking, open the Trips tab and check that the route and distance look reasonable. Review the start and finish rather than assuming every segment was captured.</li>
 </ol>
 <p>You do not need to start a timer for each drive after setup. Detection can still be affected by signal conditions and iOS behavior. For permission help, use our <a href="../../support.html">trip recording support guide</a>.</p>
+<p class="store-badge"><a href="https://gitdex.ai/go/h4i3cvg8"><img src="../../images/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a></p>
 <h2 id="records">What a mileage record tells you</h2>
 <p>A recorded drive helps answer where you went, when you left, and how far you drove. Several drives can become a Journey: for example, the drive to a trailhead, lunch in town, and the return home.</p>
 <p>For a recurring route, keep a <a href="../daily-commute-log-iphone/">daily commute log</a> and compare similar days. For travel memories, <a href="../match-iphone-photos-to-road-trip/">review suggested photos</a> and add notes after the drive.</p>
@@ -252,7 +256,7 @@ article td { color: var(--text-secondary); }
 <dt>A stop splits a day into multiple drives</dt><dd>Keep the individual records for review, or group related drives into a Journey when you want to tell the story of the whole outing.</dd>
 </dl>
 <h2 id="battery">Does automatic tracking use battery?</h2>
-<p>Yes. Active route recording uses location services. Drive duration, reception, an older battery, keeping the screen on, and Live Share all affect consumption, so there is no single daily percentage that applies to every phone.</p>
+<p>Yes, auto-tracking uses battery. Recording a route takes more power than waiting for a drive to start, because it needs more detailed location updates. Drive duration, reception, an older battery, keeping the screen on, and Live Share all affect consumption, so there is no single daily percentage that applies to every phone.</p>
 <p>Detection and recording are different loads. Detection combines motion and location signals to decide when a drive may be starting; recording the route then needs more detailed location updates. Background access makes this possible, but it does not make location tracking free of battery cost.</p>
 <p>To check your own driving pattern:</p>
 <ol>

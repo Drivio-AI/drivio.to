@@ -99,6 +99,9 @@ article td { color: var(--text-secondary); }
 .footer-links { flex-wrap: wrap; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.store-badge { margin: 32px 0; }
+.store-badge a { display: inline-block; border: none !important; text-decoration: none !important; }
+.store-badge img { display: block; width: 150px; height: 50px; margin: 0; border: 0; border-radius: 0; }
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://drivio.to/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://drivio.to/blog/"},{"@type":"ListItem","position":3,"name":"How to Share Your ETA on iPhone While Driving","item":"https://drivio.to/blog/share-eta-while-driving/"}]}
@@ -115,6 +118,7 @@ article td { color: var(--text-secondary); }
 <h2 id="maps">Share an arrival estimate with Apple Maps</h2>
 <p>Set this up before driving. In Maps, select your destination and start directions, open the route card, then choose Share ETA and a contact. If the option is missing, check Share ETA in Settings → Apps → Maps. Labels can vary by iOS version.</p>
 <p>Apple’s <a href="https://support.apple.com/en-ca/guide/iphone/iph65c86df8c/27/ios/27">ETA sharing guide</a> explains supported recipients, updated estimates during delays, and how to stop sharing. Use the route card’s sharing controls to end access for a contact.</p>
+<p class="store-badge"><a href="https://gitdex.ai/go/h4i3cvg8"><img src="../../images/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a></p>
 <h2 id="difference">Arrival time or live drive: choose what the recipient needs</h2>
 <ul><li><strong>“When should I come outside?”</strong> A navigation ETA is the relevant information. An estimate can change with traffic and route changes.</li><li><strong>“Can I follow your drive?”</strong> A live location and route view can help show progress, but a dot on a map is not a guaranteed arrival time.</li><li><strong>“Have you arrived?”</strong> Agree on a check-in method beforehand. A stale position alone does not establish whether someone has arrived.</li></ul>
 <h2 id="drivio">Use Drivio Live Share for the drive view</h2>

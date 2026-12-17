@@ -99,6 +99,9 @@ article td { color: var(--text-secondary); }
 .footer-links { flex-wrap: wrap; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.store-badge { margin: 32px 0; }
+.store-badge a { display: inline-block; border: none !important; text-decoration: none !important; }
+.store-badge img { display: block; width: 150px; height: 50px; margin: 0; border: 0; border-radius: 0; }
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://drivio.to/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://drivio.to/blog/"},{"@type":"ListItem","position":3,"name":"Match iPhone Photos to a Road Trip: Setup & Missing Photos","item":"https://drivio.to/blog/match-iphone-photos-to-road-trip/"}]}
@@ -120,6 +123,7 @@ article td { color: var(--text-secondary); }
 <li>Open the saved Journey and use Add Photo for images that were not suggested.</li>
 </ol>
 <figure class="article-preview"><img src="../../images/journey-preview.jpg" alt="Drivio Journey preview with its route, Photos section and Memory Stops" width="506" height="1100" loading="lazy" decoding="async"><figcaption>The Photos section and Memory Stops sit alongside the Journey route. App Store preview.</figcaption></figure>
+<p class="store-badge"><a href="https://gitdex.ai/go/h4i3cvg8"><img src="../../images/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a></p>
 <h2 id="matching">What matching actually checks</h2>
 <p>The current matcher looks for images taken within the Journey’s time span, including a 30-minute margin at either end. When both route coordinates and a photo location are available, it also checks a broad area around the route. It suggests up to 30 images, ordered by capture time.</p>
 <p><strong>Missing GPS is not an automatic rejection.</strong> A photo without location information can match by time. This also means an unrelated image taken during the same period can appear, so suggestions need your review. These are the current app’s rules, not a guarantee about every photo app.</p>
