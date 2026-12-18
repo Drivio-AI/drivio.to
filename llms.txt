@@ -1,9 +1,10 @@
 # Drivio
 
-> Drivio is an automatic road trip journal for iPhone. It detects and records every drive in the background, lets you replay the route, and turns the drives that matter into Journeys with photos, memory pins and shareable posters. No account is needed and trip history is stored on the phone by default.
+> Drivio is an automatic road trip journal for iPhone. It detects and records every drive in the background, lets you replay the route, and turns the drives that matter into Journeys with photos, memory pins and shareable posters. Its Explored Map lifts fog from every road you have driven and counts the states and cities. No account is needed and trip history is stored on the phone by default.
 
 - Platform: iPhone, iOS 18 or later. There is no Android app.
-- Price: free for unlimited drive recording, route replay and Journeys. Drivio Pro ($2.99 a month or $19.99 a year) adds premium poster templates without a watermark, backup to your own iCloud Drive, and Live Share.
+- Price: free for unlimited drive recording, route replay, the Explored Map and Journeys. Drivio Pro ($2.99 a month or $19.99 a year) adds backup to your own iCloud Drive, Live Share, multiple vehicles, routes matched to the road, two more poster templates, sharing without a watermark, and the Explored Map timelapse video.
+- Languages: English and Simplified Chinese. A Chinese page is at https://drivio.to/zh/
 - Download: https://apps.apple.com/app/id6762179455
 - What it is not: a mileage tracker for tax or expense reports. It does not classify business drives or export mileage reports.
 - Setup: background detection needs "Always Allow" location access and Motion & Fitness access.

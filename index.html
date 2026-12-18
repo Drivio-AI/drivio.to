@@ -17,6 +17,9 @@
 <title>Drivio — Automatic Road Trip Journal for iPhone</title>
 <meta name="description" content="Automatically record your drives on iPhone. Turn road trips into Journeys with photos, memory pins, and shareable posters. Free to start, no account needed.">
 <link rel="canonical" href="https://drivio.to/">
+<link rel="alternate" hreflang="en" href="https://drivio.to/">
+<link rel="alternate" hreflang="zh-Hans" href="https://drivio.to/zh/">
+<link rel="alternate" hreflang="x-default" href="https://drivio.to/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Drivio">
 <meta property="og:url" content="https://drivio.to/">
@@ -108,7 +111,7 @@
       "name": "Is Drivio free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. You can record unlimited drives and build unlimited Journeys for free. Drivio Pro ($2.99 a month or $19.99 a year) adds premium poster templates, iCloud backup, and Live Share."
+        "text": "Yes. You can record unlimited drives and build unlimited Journeys for free. Drivio Pro ($2.99 a month or $19.99 a year) adds iCloud backup, Live Share, multiple vehicles, extra poster templates, and sharing without a watermark."
       }
     },
     {
@@ -593,6 +596,7 @@ footer p {
       <a href="#how">How It Works</a>
       <a href="#pricing">Pricing</a>
       <a href="blog/">Blog</a>
+      <a href="zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
       <a href="https://apps.apple.com/app/apple-store/id6762179455?pt=128778562&amp;ct=website_home&amp;mt=8" class="nav-cta" target="_blank" rel="noopener">Download</a>
     </div>
   </div>
@@ -643,6 +647,11 @@ footer p {
         <p>Your commute, errands, and road trips are all logged automatically. Open any drive to see its route on the map, then replay it mile by mile with a scrubber, GPS timestamps, and adjustable playback speed.</p>
       </div>
       <div class="feature-card fade-up">
+        <div class="feature-icon sage">&#127787;</div>
+        <h3>Explored Map</h3>
+        <p>The world starts under fog, and every road you drive clears it. See how much road you have covered and the states and cities you have driven in, then watch the fog lift from your first drive to today.</p>
+      </div>
+      <div class="feature-card fade-up">
         <div class="feature-icon cream">&#128205;</div>
         <h3>Build Your Journey</h3>
         <p>Pick a few memorable drives — your weekend to Big Sur, your road trip to the coast. Group them, drop memory pins along the route, and photos from your library auto-match by time and place.</p>
@@ -653,14 +662,24 @@ footer p {
         <p>Turn any journey into a stunning vertical poster — route map, stats, and photos — ready to post on Instagram or send to family.</p>
       </div>
       <div class="feature-card fade-up">
+        <div class="feature-icon gold">&#128197;</div>
+        <h3>Year in Review</h3>
+        <p>Each December and January, Drivio puts every drive of the year on one map and makes it a poster, with how much road you drove for the first time.</p>
+      </div>
+      <div class="feature-card fade-up">
         <div class="feature-icon sage">&#128225;</div>
         <h3>Live Share</h3>
         <p>Let family follow your drive with optional Live Share. Choose a public link or private invitations, and manage active sessions in My Shares.</p>
       </div>
       <div class="feature-card fade-up">
+        <div class="feature-icon terracotta">&#128241;</div>
+        <h3>Home Screen Widget</h3>
+        <p>See the drive in progress, or the distance and duration of your last trip, without opening the app. Drivio is available in English and Simplified Chinese.</p>
+      </div>
+      <div class="feature-card fade-up">
         <div class="feature-icon rust">&#128274;</div>
         <h3>Private by Design</h3>
-        <p>Your trip history is stored on your iPhone by default. Optional backup uses your iCloud Drive; Live Share uses Apple's CloudKit. No Drivio account required. <a href="privacy.html">Read how your data is handled.</a></p>
+        <p>Your trip history is stored on your iPhone by default. Optional backup uses your iCloud Drive; Live Share uses Apple's CloudKit. No Drivio account required, and App Lock keeps your trips behind Face ID. <a href="privacy.html">Read how your data is handled.</a></p>
       </div>
     </div>
   </div>
@@ -725,7 +744,7 @@ footer p {
     <div class="section-header fade-up">
       <div class="section-label">Pricing</div>
       <h2 class="section-title">Free to use. Pro to share beautifully.</h2>
-      <p class="section-desc">Record unlimited drives and build unlimited journeys for free. Upgrade when you want premium poster templates, iCloud backup, and live share.</p>
+      <p class="section-desc">Record unlimited drives and build unlimited journeys for free. Upgrade when you want iCloud backup, Live Share, more than one vehicle, and sharing without a watermark.</p>
     </div>
     <div class="pricing-grid">
       <div class="pricing-card fade-up">
@@ -733,12 +752,12 @@ footer p {
         <div class="price">$0</div>
         <div class="yearly">Free forever</div>
         <ul>
-          <li>Unlimited auto trip recording</li>
-          <li>Unlimited journey creation</li>
-          <li>Photo auto-matching from your library</li>
-          <li>Memory pins and route notes</li>
-          <li>Basic shareable poster (with watermark)</li>
-          <li>Single-device use</li>
+          <li>Unlimited auto trip recording and history</li>
+          <li>Route replay for every drive</li>
+          <li>Explored Map, shared as an image</li>
+          <li>Unlimited Journeys with photos and memory pins</li>
+          <li>Journey and Year in Review posters (with watermark)</li>
+          <li>Saved places, trip tags, and Home Screen widget</li>
         </ul>
         <a href="https://apps.apple.com/app/apple-store/id6762179455?pt=128778562&amp;ct=website_home&amp;mt=8" class="btn btn-secondary" target="_blank" rel="noopener">Get Started</a>
       </div>
@@ -749,11 +768,12 @@ footer p {
         <div class="yearly">$19.99/yr &mdash; save 44%</div>
         <ul>
           <li>Everything in Free</li>
-          <li>Premium poster templates &mdash; no watermark</li>
-          <li>Animated poster export (for Stories / Reels)</li>
-          <li>Backup to your iCloud Drive</li>
+          <li>Backup to your iCloud Drive, restore on a new iPhone</li>
           <li>Live Share — family and friends follow along in real time</li>
-          <li>Priority support</li>
+          <li>Multiple vehicles</li>
+          <li>Routes matched to the road</li>
+          <li>Two more poster templates, shared without a watermark</li>
+          <li>Explored Map timelapse video</li>
         </ul>
         <a href="https://apps.apple.com/app/apple-store/id6762179455?pt=128778562&amp;ct=website_home&amp;mt=8" class="btn btn-primary" target="_blank" rel="noopener">Get Drivio Pro in the App</a>
       </div>
@@ -785,7 +805,7 @@ footer p {
       <h2 class="section-title">Questions before you drive</h2>
     </div>
     <div class="faq-grid">
-      <div class="feature-card"><h3>Is Drivio free?</h3><p>Yes. You can record unlimited drives and build unlimited Journeys for free. Drivio Pro ($2.99 a month or $19.99 a year) adds premium poster templates, iCloud backup, and Live Share.</p></div>
+      <div class="feature-card"><h3>Is Drivio free?</h3><p>Yes. You can record unlimited drives and build unlimited Journeys for free. Drivio Pro ($2.99 a month or $19.99 a year) adds iCloud backup, Live Share, multiple vehicles, extra poster templates, and sharing without a watermark.</p></div>
       <div class="feature-card"><h3>Do I need an account?</h3><p>No. Drivio has no sign-up. Your trip history is stored on your iPhone by default; optional backup uses your own iCloud Drive. <a href="privacy.html">How your data is handled</a>.</p></div>
       <div class="feature-card"><h3>Why does Drivio need Always location access?</h3><p>Drives start and end while the app is in the background, so Drivio needs “Always Allow” location and Motion &amp; Fitness access to detect them. With “While Using the App,” background trip detection will not work. <a href="support.html">Setup help</a>.</p></div>
       <div class="feature-card"><h3>Will Drivio drain my battery?</h3><p>Battery use varies with drive duration, GPS reception, device condition, and Live Share use. Location recording uses power while you drive. Drivio does not promise a fixed daily battery percentage. <a href="blog/automatic-trip-tracking-iphone/#battery">More on battery life</a>.</p></div>
@@ -816,6 +836,7 @@ footer p {
   <div class="container">
     <p>&copy; 2026 Drivio. All rights reserved.</p>
     <div class="footer-links">
+      <a href="zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
       <a href="blog/">Blog</a>
       <a href="mailto:support@drivio.to">Contact</a>
       <a href="support.html">Support</a>
